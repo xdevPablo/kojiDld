@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/logo.png" alt="KOJI DDL" width="260" />
+  <img src="assets/logo.png" alt="KOJI DDL" width="480" />
 </p>
 
 <p align="center">
-  <strong>Watermark-free YouTube &amp; TikTok media acquisition engine with pre-download forensic telemetry and a native dark-crimson desktop interface.</strong>
+  <strong>Watermark-free YouTube &amp; TikTok media acquisition engine with pre-download. </strong>
 </p>
 
 <p align="center">
