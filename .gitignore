@@ -1,4 +1,4 @@
-# --- Ambientes Virtuais (Obrigatório) ---
+# --- Ambientes Virtuais ---
 .venv/
 venv/
 env/
@@ -14,22 +14,26 @@ __pycache__/
 # --- Pasta de Downloads (Dados do Usuário) ---
 downloads/
 
-# --- Ferramentas Externas e Binários ---
-# O yt-dlp e o ffmpeg devem ser baixados via script/requirements, não via git
+# --- Ferramentas Externas e Binários Baixados sob Demanda ---
+assets/ffmpeg/
 ffmpeg.exe
 ffprobe.exe
 yt-dlp.exe
 
-# --- Arquivos de Build e Empacotamento (PyInstaller/Flet) ---
+# --- Arquivos de Build, Empacotamento e Logs ---
 build/
 dist/
+*.log
+*.zip
 *.spec
+!kojiDld.spec
 
-# --- Configurações de Editores (Opcional, mas recomendado) ---
+# --- Configurações de Editores / IDE ---
 .vscode/
 .idea/
 *.swp
 *.bak
+*.tmp
 
 # --- Arquivos do Sistema Operacional ---
 .DS_Store
