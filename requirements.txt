@@ -1,9 +1,10 @@
-# --- UI Framework ---
-# Responsável pela interface gráfica e animações
-flet>=0.84.0
+# --- UI Framework (Versão travada para estabilidade de build/runtime) ---
+flet==0.84.0
+flet-desktop==0.84.0
+flet-cli==0.84.0
 
 # --- Extraction Engine & Networking ---
-# O motor que processa os links, faz a extração dos metadados e contorna proteções TLS
+# yt-dlp mantido flexível para acompanhar atualizações do YouTube e TikTok
 yt-dlp>=2026.10.0
 curl_cffi>=0.7.0
 requests>=2.31.0

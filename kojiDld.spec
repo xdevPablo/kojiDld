@@ -1,5 +1,13 @@
 # -*- mode: python ; coding: utf-8 -*-
+from PyInstaller.utils.hooks import collect_submodules
 
+hidden_imports = [
+    'curl_cffi',
+    'requests',
+    'flet.app',
+    *collect_submodules('flet', filter=lambda name: not name.startswith('flet.testing')),
+    *collect_submodules('flet_desktop'),
+]
 
 a = Analysis(
     ['main.py'],
@@ -9,7 +17,7 @@ a = Analysis(
         ('assets/logo.ico', 'assets'),
         ('assets/logo.png', 'assets'),
     ],
-    hiddenimports=['curl_cffi', 'requests'],
+    hiddenimports=hidden_imports,
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],

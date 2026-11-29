@@ -1054,4 +1054,8 @@ async def main(page: ft.Page):
 
 
 if __name__ == "__main__":
-    ft.app(target=main, assets_dir=resource_path("assets"))
+    assets_path = resource_path("assets")
+    if hasattr(ft, "run"):
+        ft.run(main, assets_dir=assets_path)
+    else:
+        ft.app(target=main, assets_dir=assets_path)
