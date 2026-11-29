@@ -625,6 +625,7 @@ async def main(page: ft.Page):
         bgcolor=BG_VAULT_IDLE,
         border=ft.Border.all(1, BORDER_CONTROL),
         border_radius=RADIUS_CONTROL,
+        shadow=ft.BoxShadow(blur_radius=0, spread_radius=0, color=ft.Colors.TRANSPARENT),
         ink=True,
     )
 
@@ -647,7 +648,11 @@ async def main(page: ft.Page):
         else:
             btn_vault.bgcolor = BG_VAULT_IDLE
             btn_vault.border = ft.Border.all(1, BORDER_CONTROL)
-            btn_vault.shadow = None
+            btn_vault.shadow = ft.BoxShadow(
+                blur_radius=0,
+                spread_radius=0,
+                color=ft.Colors.TRANSPARENT,
+            )
             vault_icon.color = TEXT_SECONDARY
             vault_label.color = TEXT_SECONDARY
             vault_arrow.color = TEXT_MUTED
@@ -715,9 +720,7 @@ async def main(page: ft.Page):
         btn_extract.disabled          = True
         btn_extract.content           = "PROCESSING..."
         btn_extract.icon              = ft.Icons.HOURGLASS_TOP_ROUNDED
-        btn_extract_shell.gradient    = None
-        btn_extract_shell.bgcolor     = "#241416"
-        btn_extract_shell.shadow      = None
+        btn_extract_shell.opacity     = 0.45
         btn_scan.disabled             = True
         batch_dropdown.disabled       = True
         format_dropdown.disabled      = True
@@ -742,9 +745,7 @@ async def main(page: ft.Page):
         btn_extract.disabled          = False
         btn_extract.content           = "START EXTRACTION"
         btn_extract.icon              = ft.Icons.BOLT_ROUNDED
-        btn_extract_shell.bgcolor     = None
-        btn_extract_shell.gradient    = EXTRACT_GRADIENT_ACTIVE
-        btn_extract_shell.shadow      = EXTRACT_SHADOW_ACTIVE
+        btn_extract_shell.opacity     = 1.0
         btn_scan.disabled             = False
         batch_dropdown.disabled       = False
         format_dropdown.disabled      = False
