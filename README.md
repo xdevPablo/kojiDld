@@ -147,7 +147,7 @@ KOJI DDL separates reactive desktop presentation from concurrent network and med
 **Core Dependencies:** [Python](https://www.python.org/) (`3.11+` / CI `3.14`) · [Flet](https://flet.dev/) (`0.84.0`) · [yt-dlp](https://github.com/yt-dlp/yt-dlp) (`>=2026.10.0`) · [curl_cffi](https://github.com/lexiforest/curl_cffi) (`>=0.7.0`) · [Requests](https://requests.readthedocs.io/) (`>=2.31.0`) · [FFmpeg](https://ffmpeg.org/) (`7.1` auto-provisioned) · [PyInstaller](https://pyinstaller.org/) (`>=6.19.0`).
 
 > [!NOTE]
-> **Legal & Fair Use Notice:** KOJI DDL is intended strictly for personal archiving, educational workflows, and media you own or have explicit permission to download. Please respect copyright laws, creator rights, and the Terms of Service of every source platform.
+> **Legal & Fair Use Notice:** KOJI DLD is intended strictly for personal archiving, educational workflows, and media you own or have explicit permission to download. Please respect copyright laws, creator rights, and the Terms of Service of every source platform.
 
 ---
 
